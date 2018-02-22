@@ -8,6 +8,7 @@ This is a short description about the game.
 DevCrumbs is an independent video game company based in Terrassa, Catalonia. Born for a university project, it is formed by a group of students from the second year of the Bachelor's degree in Video Game Design and Development (UPC). Although each member of the team has been involved in similar projects before, we are currently working on our first game together. The overall aim of the company is to create enjoyable gaming experiences, a unique kind of work that we are passionate about. If we are able to feed your imagination, our mission will be accomplished!
 
 ![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/logo.png)
+
 _DevCrumb's logo. Feed your inspiration_
 
 ## About us
