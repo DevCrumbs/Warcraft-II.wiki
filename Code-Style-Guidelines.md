@@ -326,10 +326,13 @@ Align the new line with the beginning of the expression on the previous line.
 - do-while loops can be avoided.
 - Only use break and continue if they give higher readability.
 
-**Infinite loops**: Use the while(true) form
+**Infinite loops**: 
+- Use the while(true) form
 
      >`while (true)`
+
      >~~`while (1)`~~
+
      >~~`for (;;)`~~
 
 
@@ -373,46 +376,60 @@ Align the new line with the beginning of the expression on the previous line.
 
 - If there is only one sentence after the if-else statement, don’t use brackets.
      >`if (isOpen)`
+
      >`	Close()`
+
      >`else`
+
      >	`Open()`
 
      >`if (isHit) {`
+
      >`	speed--;`
+
      >`	ApplySpeed();`
+
      >`}`
 
 
-5. Classes and structs
+# 5. Classes and structs
 Use a struct when the class is essentially a data structure.
 
-Class elements must be written in this order
+- Class elements must be written in this order
 
-Class SomeClass {
-public:
-	constructor and destructor
-	public functions and methods
-private:
-	private functions and methods
+     >`Class SomeClass {`
 
-public:
-	public variables
-private: 
-private variables
+     >`public:`
 
-};
+     >`	constructor and destructor`
+
+     >`	public functions and methods`
+
+     >`private:`
+
+     >`	private functions and methods`
+
+     >`public:`
+
+     >	`public variables`
+
+     >`private: `
+
+     >`private variables`
+
+     >`};`
 
 
 
 
 
-XML
+# XML
 
-Booleans: must be 0 or 1.
+- Booleans: must be 0 or 1.
 <fullscreen value=“0”/>
 <fullscreen value=“false”/>
 
-XML data structure
+- XML data structure
 
 Animations:
 <animations>
