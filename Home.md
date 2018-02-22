@@ -2,6 +2,10 @@
 
 ![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/group.JPG)
 
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/logo.png)
+
+_Our logo_
+
 ## **Members**
 _**Lead**: Sandra Alvarez_
 * **Github**: [Sandruski](https://github.com/Sandruski)
