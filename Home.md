@@ -3,14 +3,16 @@
 # Name of the Game
 This is a short description about the game.
 
-# The team behind the game: DevCrumbs
+# The team: DevCrumbs
 
-DevCrumbs is an independent video game company based in Terrassa, Catalonia. Born for a university project, it is formed by a group of students from the second year of the Bachelor's degree in Video Game Design and Development (UPC). Although each member of the team has been involved in similar projects before, we are currently working on our first game together. The overall aim of the company is to create enjoyable gaming experiences, a unique kind of work about which we are passionate about. If we are able to feed your imagination, our mission will be accomplished!
+DevCrumbs is an independent video game company based in Terrassa, Catalonia. Born for a university project, it is formed by a group of students from the second year of the Bachelor's degree in Video Game Design and Development (UPC). Although each member of the team has been involved in similar projects before, we are currently working on our first game together. The overall aim of the company is to create enjoyable gaming experiences, a unique kind of work that we are passionate about. If we are able to feed your imagination, our mission will be accomplished!
 
 ## About us
 
 ![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/group.JPG)
 _The team. From left to right, David Varela, Manav, David Valdivia, Aleix, Sandra, Joan and Òscar_
+
+In order to cover all the areas needed to fulfill the project, each of us has a different responsability in the team. Despite that, we all will be working in those areas which request more dedication and helping each other to achieve the best results on time.
 
 **Lead**: Sandra Alvarez
 * **Github account**: [Sandruski](https://github.com/Sandruski)
