@@ -267,61 +267,70 @@ Align the new line with the beginning of the expression on the previous line.
      >`int playerX` 
 
 
-2. Variables
+# 2. Variables
 
 - Never use magic numbers!
-speed = MAX_SPEED
-speed = maxSpeed
-speed = 50
+     >`speed = MAX_SPEED`
+
+     >`speed = maxSpeed`
+
+     >~~`speed = 50`~~
 
 - If there is more than one variable of the same type, declarate them in the same line.
-int i, j, k, l
+     >`int i, j, k, l`
 
-int i
-int j
-int k
-int l
+     >~~`int i`~~
+
+     >~~`int j`~~
+
+     >~~`int k`~~
+
+     >~~`int l`~~
 
 
 - After its declaration, always initialize them.
 	- Pointers must be initialized with default nullptr (over NULL).
-	char* name = nullptr
+	     >`char* name = nullptr`
 - Floating numbers must be initialized with default 0.0f.
-float speed = 0.0f
+     >`float speed = 0.0f`
 
 - Integer and unsigned integer numbers must be initialized with default 0.
-int childs = 0
-int i = 0, j = 0 ,k = 0 ,l = 0
-i = j = k = l = 0
-uint points = 0
+     >`int childs = 0`
+
+     >~~`int i = 0, j = 0 ,k = 0 ,l = 0`~~
+
+     >~~`i = j = k = l = 0`~~
+
+     >`uint points = 0`
+
 - Booleans must be initialized with true or false.
-bool childs = 0
+     >`bool isChild= true`
 
 - Minimize the use of global variables.
 
-Pointers and references: should have their reference symbol next to the type rather than to the name.
-char* name
-PlayerState& playerState
+**Pointers and references**:
+- should have their reference symbol next to the type rather than to the name.
+     >`char* name = nullptr`
 
-Classes:
+     >~~`char *name = nullptr`~~
+
+**Classes**:
 - It is preferred to use private (or protected) variables and access functions instead of public variables, which violate the encapsulation concept (hiding information).
 
-Structs:
+**Structs**:
 - It is preferred to use global variables.
 
 
-3. Loops
+# 3. Loops
 
 - do-while loops can be avoided.
 - Only use break and continue if they give higher readability.
 
-Infinite loops: Use the while(true) form
+**Infinite loops**: Use the while(true) form
 
-while (true)
-while (1)
-for (;;)
-
-
+     >`while (true)`
+     >~~`while (1)`~~
+     >~~`for (;;)`~~
 
 
 
@@ -329,46 +338,49 @@ for (;;)
 
 
 
-4. Conditionals
-If: when using ifs avoid the use of operators whenever possible
 
-if (isOpen) {}
-if (!isOpen) {}
-if (isOpen == true) {}
-if (isOpen == false) {}
+
+# 4. Conditionals
+
+- If: when using ifs avoid the use of operators whenever possible
+
+     >`if (isOpen) {}`
+
+     >`if (!isOpen) {}`
+
+     >~~`if (isOpen == true) {}`~~
+
+     >~~`if (isOpen == false) {}`~~
 
 
 
 - the conditional should be put on a separate line
-if (isOpen)
-	Close()
-if (isOpen) Close()
+     >`if (isOpen)`
+
+     >	`Close()`
+
+     >~~`if (isOpen) Close()`~~
 
 - When working with booleans, put their true form in the if-part and leave the negative one for the else-part.
-if (isOpen)
-	Close()
-else
-	Open()
+     >`if (isOpen)`~
+
+     >	`Close()`
+
+     >`else`
+
+     >	`Open()`
+
 
 - If there is only one sentence after the if-else statement, don’t use brackets.
-if (isOpen)
-	Close()
-else
-	Open()
+     >`if (isOpen)`
+     >`	Close()`
+     >`else`
+     >	`Open()`
 
-if (isHit) {
-	speed--;
-	ApplySpeed();
-}
-
-- 
-
-if (isHit) {}
-else if (!isHit) {}
-
-if (isHit) {}
-else {}
-
+     >`if (isHit) {`
+     >`	speed--;`
+     >`	ApplySpeed();`
+     >`}`
 
 
 5. Classes and structs
