@@ -1,6 +1,6 @@
 # **Devcrumbs Games: Warcraft II**
 
-![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/QA_Plan/QT_Workflow.jpg)
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/group.JPG)
 
 ## **Members**
 _**Lead**: Sandra Alvarez_
