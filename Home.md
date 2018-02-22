@@ -7,6 +7,9 @@ This is a short description about the game.
 
 DevCrumbs is an independent video game company based in Terrassa, Catalonia. Born for a university project, it is formed by a group of students from the second year of the Bachelor's degree in Video Game Design and Development (UPC). Although each member of the team has been involved in similar projects before, we are currently working on our first game together. The overall aim of the company is to create enjoyable gaming experiences, a unique kind of work that we are passionate about. If we are able to feed your imagination, our mission will be accomplished!
 
+https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/logo.png
+_DevCrumb's logo. Feed your inspiration_
+
 ## About us
 
 ![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/group.JPG)
@@ -15,25 +18,25 @@ _The team. From left to right, David Varela, Manav, David Valdivia, Aleix, Sandr
 In order to cover all the areas needed to fulfill the project, each of us has a different responsability in the team. Despite that, we all will be working in those areas which request more dedication and helping each other to achieve the best results on time.
 
 **Lead**: Sandra Alvarez
-* **Github account**: [Sandruski](https://github.com/Sandruski)
+* **GitHub account**: [Sandruski](https://github.com/Sandruski)
 
 **Management**: Manav Lakhwani
-* **Github account**: [manavld](https://github.com/manavld)
+* **GitHub account**: [manavld](https://github.com/manavld)
 
 **Art/Audio**: David Varela
-* **Github account**: [lFreecss](https://github.com/lFreecss)
+* **GitHub account**: [lFreecss](https://github.com/lFreecss)
 
 **Code**: Óscar Hernández
-* **Github account**: [OscarHernandezG](https://github.com/OscarHernandezG)
+* **GitHub account**: [OscarHernandezG](https://github.com/OscarHernandezG)
 
 **Design**: Joan Valiente
-* **Github account**: [JoanValiente](https://github.com/JoanValiente)
+* **GitHub account**: [JoanValiente](https://github.com/JoanValiente)
 
 **QA**: David Valdivia
-* **Github account**: [AwesomeSuitGuy](https://github.com/AwesomeSuitGuy)
+* **GitHub account**: [AwesomeSuitGuy](https://github.com/AwesomeSuitGuy)
 
 **UI**: Aleix Gabarró
-* **Github account**: [aleixgab](https://github.com/aleixgab)
+* **GitHub account**: [aleixgab](https://github.com/aleixgab)
 
 # Index
 
