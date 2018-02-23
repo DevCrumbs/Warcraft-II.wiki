@@ -1,6 +1,6 @@
 ### Welcome, travellers!
 
-# Name of the Game
+# Warcraft II: The Stolen Artifacts
 This is a short description about the game.
 
 # The team: DevCrumbs
