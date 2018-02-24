@@ -1,6 +1,9 @@
 ### Welcome, travellers!
 
 # Warcraft II: The Stolen Artifacts
+
+<img src="https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/cover.jpg" width="500">
+
 This is a short description about the game.
 
 # The team: DevCrumbs
@@ -41,7 +44,18 @@ In order to cover all the areas needed to fulfill the project, each of us has a 
 
 ## Social Media
 
+If our project caught your attention and you want to follow it closer, you can do it by following us on our social media. We will make weekly posts related to the development of the game, keeping track of what we do so you don't miss a detail! 
 
+<img src="https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/twitter.png" width="100">
+[@DevCrumbsGames](https://twitter.com/DevCrumbsGames)
+<img src="https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/fb.png" width="100">
+[@DevCrumbsGames](https://www.facebook.com/DevCrumbsGames/?hc_ref=ARQWqimijSDK_shuzSrw6qsYjLmNC-wONBkCo06QK4qT29gjjS0emjQCHFN2T8OTnBE&fref=nf)
+<img src="https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/instagram.png" width="100">
+[@devcrumbsgames](https://www.instagram.com/devcrumbsgames/)
+
+For any inquiries, contact us here:
+<img src="https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/gmail.png" width="100">
+devcrumbsgames@gmail.com
 
 # Index
 
