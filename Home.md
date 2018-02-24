@@ -48,13 +48,13 @@ If our project caught your attention and you want to follow it closer, you can d
 
 <img src="https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/twitter.png" width="50">
 <a href="https://twitter.com/DevCrumbsGames">@DevCrumbsGames</a>
-<br>
+<br><br>
 <img src="https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/fb.png" width="50">
 <a href="https://www.facebook.com/DevCrumbsGames/?hc_ref=ARTF0cZCzXXpz2KL5kwmb9-dcb_KKU0qFslDeygIv4bFCEVuB7TDAJ8RLyHK_yx_MZA&fref=nf">@DevCrumbsGames</a>
-<br>
+<br><br>
 <img src="https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/instagram.png" width="50">
 <a href="https://www.instagram.com/devcrumbsgames/">@devcrumbsgames</a> 
-<br>
+<br><br>
 For any inquiries, contact us here:<br><br>
 <img src="https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/gmail.png" width="50">
 devcrumbsgames@gmail.com
