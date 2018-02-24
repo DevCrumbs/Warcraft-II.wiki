@@ -37,7 +37,7 @@ In order to cover all the areas needed to fulfill the project, each of us has a 
 * **GitHub account**: [JoanValiente](https://github.com/JoanValiente)
 
 **QA**: David Valdivia
-* **GitHub account**: [AwesomeSuitGuy](https://github.com/AwesomeSuitGuy)
+* **GitHub account**: [ValdiviaDev](https://github.com/ValdiviaDev)
 
 **UI**: Aleix Gabarró
 * **GitHub account**: [aleixgab](https://github.com/aleixgab)
