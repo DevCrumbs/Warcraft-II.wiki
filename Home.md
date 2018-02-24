@@ -39,6 +39,10 @@ In order to cover all the areas needed to fulfill the project, each of us has a 
 **UI**: Aleix Gabarró
 * **GitHub account**: [aleixgab](https://github.com/aleixgab)
 
+## Social Media
+
+
+
 # Index
 
 * [Audio Bible](https://github.com/DevCrumbs/Warcraft-II/wiki/5.-Audio-Bible)
