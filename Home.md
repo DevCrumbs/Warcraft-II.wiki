@@ -44,7 +44,7 @@ In order to cover all the areas needed to fulfill the project, each of us has a 
 
 ## Social Media
 
-If our project caught your attention and you want to follow it closer, you can do it by following us on our social media. We will make weekly posts related to the development of the game, keeping track of everything we do so you don't miss a detail! 
+If our project caught your attention and you want to follow it closer, you can do it by following us on our social media. We will make weekly posts related to the development of the game, keeping track of everything we do so you don't miss a detail! Be part of the process with comments and suggestions - they would be highly appreciated. Help us improve and grow, so we can end up creating a unique piece of art that we all - you and us - enjoy!
 
 <img src="https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/twitter.png" width="50">
 <a href="https://twitter.com/DevCrumbsGames">@DevCrumbsGames</a>
@@ -54,7 +54,7 @@ If our project caught your attention and you want to follow it closer, you can d
 <br><br>
 <img src="https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/instagram.png" width="50">
 <a href="https://www.instagram.com/devcrumbsgames/">@devcrumbsgames</a> 
-<br><br>
+<br><br><br>
 For any inquiries, contact us here:<br><br>
 <img src="https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/gmail.png" width="50">
 devcrumbsgames@gmail.com
