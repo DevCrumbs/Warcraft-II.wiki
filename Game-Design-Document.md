@@ -336,11 +336,11 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 <td>10</td>
 <td>
 
-· *Holy Vision* (reveals the area). Cost: 50 mana.
+· *Holy Vision*
 
-· *Healing* (heals allies units, 4 range). Cost: 150 mana.
+· *Healing*
 
-· *Exorcism* (deals 30 damage, 4 range). Cost: 100 mana.
+· *Exorcism*
 </td>
 </tr>
 
@@ -369,15 +369,15 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 <td>9</td>
 <td>
 
-· *Lightning* (deals 50 damage in area, range 1). Cost: 40 mana.
+· *Lightning*
 
-· *Fireball* (deals 75 damage, 4 range). Cost: 125 mana.
+· *Fireball* 
 
-· *Flame shield* (Increase allies units dmg by 5, 4 range). Cost: 100 mana. Duration: 10s.
+· *Flame shield* 
 
-· *Slow* (Reduces enemies speed by 5, 5 range). Cost: 80 mana. Duration: 20s.
+· *Slow* 
 
-· *Blizzard* (Deals 50 damage in a big area and reduces enemies speed by 2, range 6) Cost: 150 mana. Slow Duration: 15s.
+· *Blizzard* 
 </td>
 </tr>
 
@@ -518,6 +518,35 @@ Damage: 15.
 
 ### SPECIAL UNITS
 
+<table>
+
+<tr>
+<td></td>
+<td>Unit Name</td>
+<td>HP</td>
+<td>Mana</td>
+<td>Cost</td>
+<td>Sight</td>
+<td>Movement Speed</td>
+<td>Range</td>
+<td>Damage</td>
+<td>Abilities</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Alleria</td>
+<td>HP</td>
+<td>Mana</td>
+<td>Cost</td>
+<td>Sight</td>
+<td>Movement Speed</td>
+<td>Range</td>
+<td>Damage</td>
+<td>Abilities</td>
+</tr>
+
+</table>
 
 ### Alleria
 
