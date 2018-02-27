@@ -1,9 +1,8 @@
-
-# Game Pilars
-These are the elements/concepts that are the base of our game. 
-· Replayable: Because of the randomization of the map generation and all the valid strategies, each game is different from the previous one.
-· Units management.
-· Exploration: The dungeon pattern of the map, the way to get gold and the objective of rescuing allies; reinforces the exploration of the different zones to became stronger. 
+# Game Pillars
+These are the elements/concepts that are the base of our game.
+- Replayable: Because of the randomization of the map generation and all the valid strategies, each game is different from the previous one.
+- Units management.
+- Exploration: The dungeon pattern of the map, the way to get gold and the objective of rescuing allies; reinforces the exploration of the different zones to became stronger. 
 # Gameplay
 ## Objectives
 The main objective of the game is to defeat Ner’zhul and reclaim one of the artifacts that has robbed the horde. 
