@@ -283,6 +283,118 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 
 ### ALIES
 
+<table>
+
+<tr>
+<td></td>
+<td>Unit Name</td>
+<td>HP</td>
+<td>Mana</td>
+<td>Cost</td>
+<td>Sight</td>
+<td>Movement Speed</td>
+<td>Range</td>
+<td>Damage</td>
+<td>Abilities</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Footman</td>
+<td>60</td>
+<td>-</td>
+<td>500 gold</td>
+<td>4</td>
+<td>10</td>
+<td>1</td>
+<td>6</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Elven Archer</td>
+<td>50</td>
+<td>-</td>
+<td>400 gold</td>
+<td>9</td>
+<td>10</td>
+<td>4</td>
+<td>5</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Paladin</td>
+<td>90</td>
+<td>250</td>
+<td>800 gold</td>
+<td>4</td>
+<td>13</td>
+<td>1</td>
+<td>10</td>
+<td>
+
+· *Holy Vision* (reveals the area). Cost: 50 mana.
+
+· *Healing* (heals allies units, 4 range). Cost: 150 mana.
+
+· *Exorcism* (deals 30 damage, 4 range). Cost: 100 mana.
+</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Ballista</td>
+<td>110</td>
+<td>-</td>
+<td>900 gold</td>
+<td>9</td>
+<td>5</td>
+<td>8</td>
+<td>80</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Mage</td>
+<td>60</td>
+<td>250</td>
+<td>1200 gold</td>
+<td>9</td>
+<td>8</td>
+<td>3</td>
+<td>9</td>
+<td>
+
+· *Lightning* (deals 50 damage in area, range 1). Cost: 40 mana.
+
+· *Fireball* (deals 75 damage, 4 range). Cost: 125 mana.
+
+· *Flame shield* (Increase allies units dmg by 5, 4 range). Cost: 100 mana. Duration: 10s.
+
+· *Slow* (Reduces enemies speed by 5, 5 range). Cost: 80 mana. Duration: 20s.
+
+· *Blizzard* (Deals 50 damage in a big area and reduces enemies speed by 2, range 6) Cost: 150 mana. Slow Duration: 15s.
+</td>
+</tr>
+
+<tr>
+<td>Gryphon Rider</td>
+<td>Unit Name</td>
+<td>100</td>
+<td>-</td>
+<td>1200 gold</td>
+<td>6</td>
+<td>14</td>
+<td>4</td>
+<td>15</td>
+<td>-</td>
+</tr>
+
+</table>
 
 ### Footman
 
