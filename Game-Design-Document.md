@@ -33,7 +33,7 @@ We also have defensive towers, which will have to be built too. We can build the
 
 
 
-## Buildings 
+# Buildings 
 
 In this section we will explain all the buildings that we can see in the game with details; what do they do, their HP, their upgrades, etc.
 
@@ -279,7 +279,7 @@ Requires CASTLE.
 
 We also can find buildings of the enemies. Apparently they are decorative, to feel the environment more real, but if we destroy them we will get gold. 
 
-## Units
+# Units
 
 ### ALIES
 
@@ -583,11 +583,11 @@ Damage: 50.
 
 ABILITIES:
 
- 	· Dark portal (opens a portal and invokes 5 Grunts)
+ 	· Dark portal (opens a portal and invokes 5 Grunts).
 
 	· Death Coil (creates a field of dark energy that deals 10 dmg/sec). Duration 10s.
 
- 	· Raise dead  (invokes 3 Death Knights)
+ 	· Raise dead  (invokes 3 Death Knights).
 
 
 
