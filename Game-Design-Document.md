@@ -336,11 +336,11 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 <td>10</td>
 <td>
 
-· *Holy Vision*
+· Holy Vision
 
-· *Healing*
+· Healing
 
-· *Exorcism*
+· Exorcism
 </td>
 </tr>
 
@@ -369,21 +369,21 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 <td>9</td>
 <td>
 
-· *Lightning*
+· Lightning
 
-· *Fireball* 
+· Fireball
 
-· *Flame shield* 
+· Flame shield
 
-· *Slow* 
+· Slow 
 
-· *Blizzard* 
+· Blizzard
 </td>
 </tr>
 
 <tr>
+<td>*PHOTO*</td>
 <td>Gryphon Rider</td>
-<td>Unit Name</td>
 <td>100</td>
 <td>-</td>
 <td>1200 gold</td>
@@ -525,7 +525,6 @@ Damage: 15.
 <td>Unit Name</td>
 <td>HP</td>
 <td>Mana</td>
-<td>Cost</td>
 <td>Sight</td>
 <td>Movement Speed</td>
 <td>Range</td>
@@ -536,14 +535,44 @@ Damage: 15.
 <tr>
 <td>*PHOTO*</td>
 <td>Alleria</td>
-<td>HP</td>
-<td>Mana</td>
-<td>Cost</td>
-<td>Sight</td>
-<td>Movement Speed</td>
-<td>Range</td>
-<td>Damage</td>
-<td>Abilities</td>
+<td>130</td>
+<td>-</td>
+<td>13</td>
+<td>10</td>
+<td>7</td>
+<td>15</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Turalyon</td>
+<td>180</td>
+<td>250</td>
+<td>6</td>
+<td>13</td>
+<td>1</td>
+<td>14</td>
+<td>. Holy Nova</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Khadgar</td>
+<td>120</td>
+<td>250</td>
+<td>9</td>
+<td>8</td>
+<td>6</td>
+<td>16</td>
+<td>
+
+. Lightning Storm
+
+· Flame barrier
+
+· Frozen Blizzard
+</td>
 </tr>
 
 </table>
