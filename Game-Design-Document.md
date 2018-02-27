@@ -638,6 +638,99 @@ ABILITIES:
 
 ### ENEMIES
 
+<table>
+
+<tr>
+<td></td>
+<td>Unit Name</td>
+<td>HP</td>
+<td>Mana</td>
+<td>Sight</td>
+<td>Movement Speed</td>
+<td>Range</td>
+<td>Damage</td>
+<td>Abilities</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Grunt</td>
+<td>60</td>
+<td>-</td>
+<td>4</td>
+<td>10</td>
+<td>1</td>
+<td>6</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Troll Axethrower</td>
+<td>50</td>
+<td>-</td>
+<td>9</td>
+<td>10</td>
+<td>5</td>
+<td>4</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Ogre</td>
+<td>90</td>
+<td>250</td>
+<td>4</td>
+<td>13</td>
+<td>1</td>
+<td>10</td>
+<td>. Bloodlust</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Catapult</td>
+<td>110</td>
+<td>-</td>
+<td>9</td>
+<td>5</td>
+<td>8</td>
+<td>80</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Death Knight</td>
+<td>60</td>
+<td>250</td>
+<td>9</td>
+<td>8</td>
+<td>3</td>
+<td>9</td>
+<td>
+
+. Touch of darkness
+
+. Haste
+</td>
+</tr>
+
+<tr>
+<td>*PHOTO*</td>
+<td>Dragon</td>
+<td>100</td>
+<td>-</td>
+<td>6</td>
+<td>14</td>
+<td>4</td>
+<td>15</td>
+<td>-</td>
+</tr>
+
+
+</table>
 
 ### Grunt
 
