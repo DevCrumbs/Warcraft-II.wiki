@@ -92,6 +92,3 @@ SOFTWARE.
 * [Art Bible](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible)
 
 * [QA Plan](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan)
-
-Disclaimer
-<I>Warcraft II: The Stolen Artifacts</I> is a non-profit game for educational purposes only. We do not intended to earn profits from it, since it is part of a university project. All the assets - sprites and audio - used in our game from the original <I>Warcraft II: Tides of Darkness</I> are property of Blizzard Entertainment. This work is just produced for our personal enjoyment and that of other Warcraft players.
