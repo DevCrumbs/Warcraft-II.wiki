@@ -5,7 +5,7 @@ These are the elements/concepts that are the base of our game.
 - <b>Exploration:</b> The dungeon pattern of the map, the way to get gold and the objective of rescuing allies; reinforces the exploration of the different zones to became stronger. 
 # Gameplay
 ## Objectives
-The main objective of the game is to defeat Ner’zhul and reclaim one of the artifacts that has robbed the horde. 
+The main objective of the game is to defeat Ner’zhul and reclaim one of the artifacts robbed by the horde. 
 Anyway, we also have to rescue three important characters (Kadghar, Turalyon and Alleria) who will help us in the fight against Ner’zhul, and keep our base safe.
 In order to complete all these objectives, we have to be smart, patients, think the best strategy for each situation and explore every corner of the map.
 We will lose if the base is destroyed or we lose all our troops, and we will win if we defeat Ner’zhul and reclaim the artifact.
