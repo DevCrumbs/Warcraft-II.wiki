@@ -299,7 +299,9 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Foot.jpg)![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanFootman.jpg)</td>
+<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Foot.jpg)
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanFootman.jpg)</td>
 <td>Footman</td>
 <td>60</td>
 <td>-</td>
@@ -312,7 +314,9 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Aface.jpg)![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/ElfArcher.jpg)</td>
+<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Aface.jpg)
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/ElfArcher.jpg)</td>
 <td>Elven Archer</td>
 <td>50</td>
 <td>-</td>
@@ -325,7 +329,9 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Night.jpg)![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanKnight.jpg)</td>
+<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Night.jpg)
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanKnight.jpg)</td>
 <td>Paladin</td>
 <td>90</td>
 <td>250</td>
@@ -358,7 +364,9 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Mage.jpg)![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanMage.jpg)</td>
+<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Mage.jpg)
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanMage.jpg)</td>
 <td>Mage</td>
 <td>60</td>
 <td>250</td>
@@ -382,7 +390,9 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Gryph.jpg)![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanGryphon.jpg)</td>
+<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Gryph.jpg)
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanGryphon.jpg)</td>
 <td>Gryphon Rider</td>
 <td>100</td>
 <td>-</td>
