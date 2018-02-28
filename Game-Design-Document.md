@@ -299,7 +299,9 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Foot.jpg)
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Foot.jpg)
 
 ![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanFootman.jpg)</td>
 <td>Footman</td>
@@ -314,7 +316,9 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Aface.jpg)
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Aface.jpg)
 
 ![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/ElfArcher.jpg)</td>
 <td>Elven Archer</td>
@@ -329,7 +333,9 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Night.jpg)
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Night.jpg)
 
 ![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanKnight.jpg)</td>
 <td>Paladin</td>
@@ -351,7 +357,9 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanBallista.jpg)</td>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanBallista.jpg)</td>
 <td>Ballista</td>
 <td>110</td>
 <td>-</td>
@@ -364,7 +372,9 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Mage.jpg)
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Mage.jpg)
 
 ![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanMage.jpg)</td>
 <td>Mage</td>
@@ -390,7 +400,9 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Gryph.jpg)
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Gryph.jpg)
 
 ![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanGryphon.jpg)</td>
 <td>Gryphon Rider</td>
