@@ -286,7 +286,7 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 <table>
 
 <tr>
-<td>Photo</td>
+<td>Image</td>
 <td>Unit Name</td>
 <td>HP</td>
 <td>Mana</td>
@@ -543,7 +543,7 @@ Damage: 15.
 <table>
 
 <tr>
-<td>Photo</td>
+<td>Image</td>
 <td>Unit Name</td>
 <td>HP</td>
 <td>Mana</td>
@@ -669,7 +669,7 @@ ABILITIES:
 <table>
 
 <tr>
-<td>Photo</td>
+<td>Image</td>
 <td>Unit Name</td>
 <td>HP</td>
 <td>Mana</td>
@@ -903,6 +903,238 @@ ABILITIES:
  	· Raise dead  (invokes 3 Death Knights).
 
 
+
+# Abilities
+Some units have special abilities that will appear in the panel (bottom-right) if we have selected those units.
+Enemies also have abilities, so be careful! 
+
+### Humans Abilities
+
+<table>
+
+<tr>
+<td>Icon</td>
+<td>Ability Name</td>
+<td>Unit</td>
+<td>Mana</td>
+<td>Range</td>
+<td>Effect</td>
+<td>Duration</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/Lightningico.jpg)</td>
+<td>Lightning</td>
+<td>Mage</td>
+<td>40</td>
+<td>1</td>
+<td>Deals 50 damage in area</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/Fireballico.jpg)</td>
+<td>Fireball</td>
+<td>Mage</td>
+<td>125</td>
+<td>4</td>
+<td>Deals 75 damage in a straight line</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/Flameshieldico.jpg)</td>
+<td>Flameshield</td>
+<td>Mage</td>
+<td>100</td>
+<td>4</td>
+<td>Increase allies units dmg by 5</td>
+<td>10 sec</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/Slowico.jpg)</td>
+<td>Slow</td>
+<td>Mage</td>
+<td>80</td>
+<td>5</td>
+<td>Reduces enemies speed by 5</td>
+<td>20 sec</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/Blizzardico.jpg)</td>
+<td>Blizzard</td>
+<td>Mage</td>
+<td>150</td>
+<td>6</td>
+<td>Deals 50 damage in a big area and reduces enemies speed by 2</td>
+<td>15 sec</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/Holyvisionico.jpg)</td>
+<td>Holly Vision</td>
+<td>Paladin</td>
+<td>50</td>
+<td>-</td>
+<td>Reveals the current area</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/Healingico.jpg)</td>
+<td>Healing</td>
+<td>Paladin</td>
+<td>150</td>
+<td>4</td>
+<td>Heals allies units in area</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/Exorcismico.jpg)</td>
+<td>Exorcism</td>
+<td>Paladin</td>
+<td>100</td>
+<td>4</td>
+<td>Deals 30 damage in area</td>
+<td>-</td>
+</tr>
+
+</table>
+
+### Special Units Abilities
+
+<table>
+
+<tr>
+<td>Icon</td>
+<td>Ability Name</td>
+<td>Unit</td>
+<td>Mana</td>
+<td>Range</td>
+<td>Effect</td>
+<td>Duration</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/lightningstorm.jpg)</td>
+<td>Lightning Storm</td>
+<td>Khadgar</td>
+<td>75</td>
+<td>1</td>
+<td>Deals 50 damage in area</td>
+<td>-</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/flamebarrier.jpg)</td>
+<td>Flame Barrier</td>
+<td>Khadgar</td>
+<td>100</td>
+<td>6</td>
+<td>Increase alies damage by 6</td>
+<td>10 sec</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/frozenblizzard.jpg)</td>
+<td>Frozen Blizzard</td>
+<td>Khadgar</td>
+<td>150</td>
+<td>6</td>
+<td>Deals 75 damage in a big area and reduces enemies speed by 3</td>
+<td>15 sec</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/holynova.jpg)</td>
+<td>Holy Nova</td>
+<td>Turalyon</td>
+<td>250</td>
+<td>4</td>
+<td>Deals 50 damage and heal allies units</td>
+<td>-</td>
+</tr>
+
+</table>
+
+### Horde Abilities
+
+<table>
+
+<tr>
+<td>Icon</td>
+<td>Ability Name</td>
+<td>Unit</td>
+<td>Mana</td>
+<td>Range</td>
+<td>Effect</td>
+<td>Duration</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/Bloodlustico.jpg)</td>
+<td>Bloodlust</td>
+<td>Ogre</td>
+<td>250</td>
+<td>4</td>
+<td>Increase enemies damage by 5</td>
+<td>10 sec</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/Hasteico.jpg)</td>
+<td>Haste</td>
+<td>Death Knight</td>
+<td>100</td>
+<td>4</td>
+<td>Increase enemies movement speed by 3/td>
+<td>20 sec</td>
+</tr>
+
+<tr>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Abilities/Todarknessico.jpg)</td>
+<td>Touch of darkness</td>
+<td>Death Knight</td>
+<td>150</td>
+<td>2</td>
+<td>Deals 40 damage</td>
+<td>-</td>
+</tr>
+
+</table>
 
 # MAP
 ### Player base
