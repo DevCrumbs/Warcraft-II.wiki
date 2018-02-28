@@ -543,7 +543,7 @@ Damage: 15.
 <table>
 
 <tr>
-<td></td>
+<td>Photo</td>
 <td>Unit Name</td>
 <td>HP</td>
 <td>Mana</td>
@@ -555,7 +555,9 @@ Damage: 15.
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/SpecialUnits/HeroAlleriaWC2.jpg)</td>
 <td>Alleria</td>
 <td>130</td>
 <td>-</td>
@@ -567,7 +569,9 @@ Damage: 15.
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/SpecialUnits/HeroTuralyonWC2.jpg)</td>
 <td>Turalyon</td>
 <td>180</td>
 <td>250</td>
@@ -579,7 +583,9 @@ Damage: 15.
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/SpecialUnits/HeroKhadgarWC2.jpg)</td>
 <td>Khadgar</td>
 <td>120</td>
 <td>250</td>
