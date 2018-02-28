@@ -663,7 +663,7 @@ ABILITIES:
 <table>
 
 <tr>
-<td></td>
+<td>Photo</td>
 <td>Unit Name</td>
 <td>HP</td>
 <td>Mana</td>
@@ -675,7 +675,11 @@ ABILITIES:
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Horde/Grunt.jpg)
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Horde/OrcGrunt.jpg)</td>
 <td>Grunt</td>
 <td>60</td>
 <td>-</td>
@@ -687,7 +691,11 @@ ABILITIES:
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Horde/Axe.jpg)
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Horde/TrollAxethwr.jpg)</td>
 <td>Troll Axethrower</td>
 <td>50</td>
 <td>-</td>
@@ -699,7 +707,11 @@ ABILITIES:
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Horde/Ogre.jpg)
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Horde/OrcOgre.jpg)</td>
 <td>Ogre</td>
 <td>90</td>
 <td>250</td>
@@ -711,7 +723,9 @@ ABILITIES:
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Horde/OrCatapult.jpg)</td>
 <td>Catapult</td>
 <td>110</td>
 <td>-</td>
@@ -723,7 +737,11 @@ ABILITIES:
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Horde/Dkwc2.jpg)
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Horde/OrcDeathknight.jpg)</td>
 <td>Death Knight</td>
 <td>60</td>
 <td>250</td>
@@ -740,7 +758,11 @@ ABILITIES:
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Horde/Dragon.jpg)
+
+![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Horde/OrcDragon.jpg)</td>
 <td>Dragon</td>
 <td>100</td>
 <td>-</td>
