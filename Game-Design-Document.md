@@ -299,7 +299,7 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Foot.png)![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanFootman.png)</td>
 <td>Footman</td>
 <td>60</td>
 <td>-</td>
@@ -312,7 +312,7 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Aface.png)![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/ElfArcher.png)</td>
 <td>Elven Archer</td>
 <td>50</td>
 <td>-</td>
@@ -325,7 +325,7 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Night.png)![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanKnight.png)</td>
 <td>Paladin</td>
 <td>90</td>
 <td>250</td>
@@ -345,7 +345,7 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanBallista.png)</td>
 <td>Ballista</td>
 <td>110</td>
 <td>-</td>
@@ -358,7 +358,7 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Mage.png)![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanMage.png)</td>
 <td>Mage</td>
 <td>60</td>
 <td>250</td>
@@ -382,7 +382,7 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>*PHOTO*</td>
+<td>![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Gryph.png)![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanGryphon.png)</td>
 <td>Gryphon Rider</td>
 <td>100</td>
 <td>-</td>
