@@ -286,7 +286,7 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 <table>
 
 <tr>
-<td></td>
+<td>Photo</td>
 <td>Unit Name</td>
 <td>HP</td>
 <td>Mana</td>
@@ -299,8 +299,7 @@ We also can find buildings of the enemies. Apparently they are decorative, to fe
 </tr>
 
 <tr>
-<td>
-![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/Foot.jpg)
+<td>![](https://github.com/DevCrumbs/Warcraft-II/docs/Wiki_Files/GDD/Humans/Foot.jpg)
 
 ![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/GDD/Humans/HumanFootman.jpg)</td>
 <td>Footman</td>
