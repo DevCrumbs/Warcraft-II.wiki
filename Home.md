@@ -99,7 +99,7 @@ SOFTWARE.
 
 * [Art Bible](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible)
 
-* [Tech Design Document](https://github.com/DevCrumbs/Warcraft-II/wiki/7-.-Tech-Design-Document)
+* [Tech Design Document](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document)
 
 * [QA Plan](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan)
 
