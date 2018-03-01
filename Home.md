@@ -42,6 +42,26 @@ In order to cover all the areas needed to fulfill the project, each of us has a 
 **UI**: Aleix Gabarró
 * **GitHub account**: [aleixgab](https://github.com/aleixgab)
 
+# Index
+
+* [General Analysis of Warcraft II](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II)
+
+* [From Warcraft II to Our Game](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game)
+
+* [Game Design Document](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document)
+
+* [User Interface Document](https://github.com/DevCrumbs/Warcraft-II/wiki/4.-User-Interface-Document)
+
+* [Audio Bible](https://github.com/DevCrumbs/Warcraft-II/wiki/5.-Audio-Bible)
+
+* [Art Bible](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible)
+
+* [Tech Design Document](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document)
+
+* [QA Plan](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan)
+
+* [Production Plan](https://github.com/DevCrumbs/Warcraft-II/wiki/9.-Production-Plan)
+
 ## Social Media
 
 If our project caught your attention and you want to follow it closer, you can do it by following us on our social media. We will make weekly posts related to the development of the game, keeping track of everything we do so you don't miss a detail! Be part of the process with comments and suggestions - they would be highly appreciated. Help us improve and grow, so we can end up creating a unique piece of art that we all - you and us - enjoy!
@@ -84,23 +104,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
-
-# Index
-
-* [General Analysis of Warcraft II](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II)
-
-* [From Warcraft II to Our Game](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game)
-
-* [Game Design Document](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document)
-
-* [User Interface Document](https://github.com/DevCrumbs/Warcraft-II/wiki/4.-User-Interface-Document)
-
-* [Audio Bible](https://github.com/DevCrumbs/Warcraft-II/wiki/5.-Audio-Bible)
-
-* [Art Bible](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible)
-
-* [Tech Design Document](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document)
-
-* [QA Plan](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan)
-
-* [Production Plan](https://github.com/DevCrumbs/Warcraft-II/wiki/9.-Production-Plan)
