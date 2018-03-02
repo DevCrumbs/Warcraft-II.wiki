@@ -104,3 +104,5 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
+
+<p align="left"><a a href="https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II">Next ></a></p>
