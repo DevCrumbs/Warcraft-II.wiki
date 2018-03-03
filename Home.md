@@ -3,7 +3,7 @@
 # Warcraft II: The Stolen Artifacts
 
 <img src="https://github.com/DevCrumbs/Warcraft-II/blob/Develompent/docs/Wiki_Files/Home/cover.jpg" width="500">
-<I>Drawing of Ner'zhul</I>
+<br><I>Drawing of Ner'zhul</I><br>
 
 This is a short description about the game.
 
