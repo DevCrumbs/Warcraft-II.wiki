@@ -2,7 +2,7 @@
 
 # Warcraft II: The Stolen Artifacts
 
-![](https://github.com/DevCrumbs/Warcraft-II/blob/master/docs/Wiki_Files/Home/cover.jpg)
+![](https://github.com/DevCrumbs/Warcraft-II/blob/Develompent/docs/Wiki_Files/Home/cover.jpg)
 
 This is a short description about the game.
 
