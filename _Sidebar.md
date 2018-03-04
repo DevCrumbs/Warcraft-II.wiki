@@ -5,6 +5,7 @@
      * [The Team: DevCrumbs](https://github.com/DevCrumbs/Warcraft-II/wiki#the-team-devcrumbs)
      * [Social Media](https://github.com/DevCrumbs/Warcraft-II/wiki#social-media)
      * [License](https://github.com/DevCrumbs/Warcraft-II/wiki#license)
+
 * [The Original Game: Warcraft II](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II)
      * [The RTS Genre](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#the-rts-genre)
      * [Warcraft II: Tides of Darkness](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#warcraft-ii-tides-of-darkness)
@@ -29,6 +30,18 @@
                * [7.10 Warhammer 40,000: Dawn of War III (2017)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#710-warhammer-40000-dawn-of-war-iii-2017)
                * [7.11 Total War: Warhammer II (2017)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#711-total-war-warhammer-ii-2017)
                * [7.12 SpellForce 3 (2017)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#712-spellforce-3-2017)
+
+* [From Warcraft II to our game](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game)
+     * [The starting point](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game#the-starting-point)
+          * [What are players asking for?](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game#what-are-players-asking-for)
+          * [Target audience analysis](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game#target-audience-analysis)
+     * [Two new genres](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game#two-new-genres)
+          * [Rogue-like](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game#rogue-like)
+          * [Dungeon Crawler](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game#dungeon-crawler)
+     * [The ultimate mix](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game#the-ultimate-mix)
+          * [What's out there?](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game#whats-out-there)
+          * [Our innovations and goal](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game#our-innovations-and-goal)
+          * [SWOT analysis (of the game)](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game#swot-analysis-of-the-game)
 
 
 
