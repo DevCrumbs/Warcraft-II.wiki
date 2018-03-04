@@ -103,6 +103,15 @@
      * [External libraries](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#external-libraries)
      * [Build delivery method](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#build-delivery-method)
 
+* [QA Plan](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan)
+     * [Tools used](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan#tools-used)
+     * [Milestone delivery protocol](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan#milestone-delivery-protocol)
+     * [Workflows used](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan#workflows-used)
+     * [Bug report parameters](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan#bug-report-parameters)
+     * [Process for Quality Assurance & Quality Testing](https://github.com/DevCrumbs/Warcraft-II/wiki/8.-QA-Plan#process-for-quality-assurance--quality-testing)
+     
+
+
 
 
 
