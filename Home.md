@@ -5,7 +5,7 @@
 <img src="https://github.com/DevCrumbs/Warcraft-II/blob/Develompent/docs/Wiki_Files/Home/cover.jpg" width="500">
 <br><I>Drawing of Ner'zhul</I><br><br>
 
-This is a short description about the game.
+Warcraft II: The Stolen Artifacts is an expansion that derives from the videogame Warcraft II: Tides of Darkness. The game is set after the events of Tides of Darkness, in which a small group of the Azeroth's army must expedition to a now destroyed Draenor to find the legendary alliance expeditioners that became trapped in Draenor, and defeat the evil Ner’zhul, by retrieving one of the four artifacts that he stole from Azeroth.
 
 # The team: DevCrumbs
 
