@@ -9,12 +9,6 @@ Warcraft II: The Stolen Artifacts is an expansion that derives from the videogam
 
 The player must command this expedition in an RTS dungeon crawler game in which they must recover the remaints of that legendary expedition in order to defeat Ner’zhul. Every time the expedition enters Draenor the construction of the land, and the path they will have to take will be different, so the game will be different every run the player makes.
 
-# Main index
-
-* [The Team: DevCrumbs](https://github.com/DevCrumbs/Warcraft-II/wiki#the-team-devcrumbs)
-* [Social Media](https://github.com/DevCrumbs/Warcraft-II/wiki#social-media)
-* [License](https://github.com/DevCrumbs/Warcraft-II/wiki#license)
-
 # The team: DevCrumbs
 
 DevCrumbs is an independent video game company based in Terrassa, Catalonia. Born from a university project, it is formed by a group of students from the second year of the Bachelor's degree in Video Game Design and Development (UPC). Although each member of the team has been involved in similar projects before, we are currently working on our first game together. The overall aim of the company is to create enjoyable gaming experiences, a unique kind of work that we are passionate about. If we are able to feed your imagination, our mission will be accomplished!
