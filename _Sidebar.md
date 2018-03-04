@@ -43,6 +43,32 @@
           * [Our innovations and goal](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game#our-innovations-and-goal)
           * [SWOT analysis (of the game)](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game#swot-analysis-of-the-game)
 
+* [Game Design Document](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document)
+     * [Overview](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#overview)
+     * [Lore](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#lore)
+     * [Game Pillars](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#game-pillars)
+     * [Game Flow](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#game-flow)
+     * [Gameplay](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#gameplay)
+          * [Objectives](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#objectives)
+          * [Win/Loss Conditions](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#winloss-conditions)
+          * [Gameplay Systems](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#gameplay-systems)
+     * [Elements/Features](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#elementsfeatures)
+          * [Buildings](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#buildings-1)
+          * [Technology Tree](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#technology-tree)
+          * [Units](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#units)
+          * [Units' Abilities](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#units-abilities)
+     * [Map](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#map)
+          * [Fog of War](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#fog-of-war)
+          * [Seed System](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#seed-system)
+     * [Learn to Play](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#learn-to-play)
+          * ["Tutorial" Mode](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#tutorial-mode)
+          * [Units Voices](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#units-voices)
+     * [Rewards](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#rewards)
+     * [Controls](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#controls)
+       
+
+
+
 
 
 
