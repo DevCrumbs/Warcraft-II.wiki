@@ -19,17 +19,6 @@
           * [5. Gameplay](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#5-gameplay)
           * [6. Market positioning](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#6-market-positioning)
           * [7. Similar games](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#7-similar-games)
-               * [7.1 Dune II (1992)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#71-dune-ii-1992)
-               * [7.2 Command & Conquer (1995)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#72-command--conquer-1995)
-               * [7.3 Total Annihilation (1995)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#73-total-annihilation-1995)
-               * [7.4 Age of Empires (1997)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#74-age-of-empires-1997)
-               * [7.5 Homeworld (1999)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#75-homeworld-1999)
-               * [7.6 Battle Realms (2001)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#76-battle-realms-2001)
-               * [7.8 Civilization VI (2016)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#78-civilization-vi-2016)
-               * [7.9 Halo Wars 2 (2017)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#79-halo-wars-2-2017)
-               * [7.10 Warhammer 40,000: Dawn of War III (2017)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#710-warhammer-40000-dawn-of-war-iii-2017)
-               * [7.11 Total War: Warhammer II (2017)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#711-total-war-warhammer-ii-2017)
-               * [7.12 SpellForce 3 (2017)](https://github.com/DevCrumbs/Warcraft-II/wiki/1.-The-original-game:-Warcraft-II#712-spellforce-3-2017)
 
 * [From Warcraft II to our game](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game)
      * [The starting point](https://github.com/DevCrumbs/Warcraft-II/wiki/2.-From-Warcraft-II-to-our-game#the-starting-point)
@@ -65,6 +54,17 @@
           * [Units Voices](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#units-voices)
      * [Rewards](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#rewards)
      * [Controls](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#controls)
+
+* [User Interface Document](https://github.com/DevCrumbs/Warcraft-II/wiki/4.-User-Interface-Document)
+     * [UI Document](https://github.com/DevCrumbs/Warcraft-II/wiki/4.-User-Interface-Document#ui-document)
+          * [Main Menu](https://github.com/DevCrumbs/Warcraft-II/wiki/4.-User-Interface-Document#main-menu)
+          * [In game](https://github.com/DevCrumbs/Warcraft-II/wiki/4.-User-Interface-Document#in-game)
+          * [Pause menu](https://github.com/DevCrumbs/Warcraft-II/wiki/4.-User-Interface-Document#pause-menu)
+          * [Buildings](https://github.com/DevCrumbs/Warcraft-II/wiki/4.-User-Interface-Document#buildings)
+          * [Victory screen](https://github.com/DevCrumbs/Warcraft-II/wiki/4.-User-Interface-Document#victory-screen)
+
+
+
        
 
 
