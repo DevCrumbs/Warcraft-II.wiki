@@ -80,7 +80,11 @@
           * [Camera](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#camera)
           * [Scale](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#scale)
      * [Color Palettes](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#color-palettes)
+          * [Visual Hierarchy](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#visual-hierarchy)
      * [UI](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#ui)
+          * [Main Menu](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#main-menu)
+               * [In game](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#in-game)          
+          * [Font](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#font)
      * [Technical Guidelines](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#technical-guidelines)
 
 * [Tech Design Document](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document)
