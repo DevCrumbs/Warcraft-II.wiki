@@ -11,9 +11,9 @@ The player must command this expedition in an RTS dungeon crawler game in which 
 
 # Main index
 
-     * [The Team: DevCrumbs](https://github.com/DevCrumbs/Warcraft-II/wiki#the-team-devcrumbs)
-     * [Social Media](https://github.com/DevCrumbs/Warcraft-II/wiki#social-media)
-     * [License](https://github.com/DevCrumbs/Warcraft-II/wiki#license)
+* [The Team: DevCrumbs](https://github.com/DevCrumbs/Warcraft-II/wiki#the-team-devcrumbs)
+* [Social Media](https://github.com/DevCrumbs/Warcraft-II/wiki#social-media)
+* [License](https://github.com/DevCrumbs/Warcraft-II/wiki#license)
 
 # The team: DevCrumbs
 
