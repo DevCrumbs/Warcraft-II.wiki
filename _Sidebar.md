@@ -70,6 +70,22 @@
      * [Samples](https://github.com/DevCrumbs/Warcraft-II/wiki/5.-Audio-Bible#samples)
      * [Technical Guidelines](https://github.com/DevCrumbs/Warcraft-II/wiki/5.-Audio-Bible#technical-guidelines)
 
+* [Art Bible](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible)
+     * [References](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#references)
+     * [Art Style](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#art-style)
+          * [Characters](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#characters)
+          * [Scenarios](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#scenarios)
+          * [Level of Detail](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#lod-level-of-detail)
+          * [Camera](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#camera)
+          * [Scale](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#scale)
+     * [Color Palettes](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#color-palettes)
+     * [UI](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#ui)
+     * [Technical Guidelines](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#technical-guidelines)
+
+
+
+
+
 
 
 
