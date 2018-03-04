@@ -34,7 +34,7 @@
 
 * [Game Design Document](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document)
      * [Overview](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#overview)
-     * [Lore](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#lore)
+     * [Plot](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#plot)
      * [Game Pillars](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#game-pillars)
      * [Game Flow](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#game-flow)
      * [Gameplay](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#gameplay)
