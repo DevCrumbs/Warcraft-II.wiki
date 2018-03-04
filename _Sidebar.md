@@ -82,6 +82,27 @@
      * [UI](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#ui)
      * [Technical Guidelines](https://github.com/DevCrumbs/Warcraft-II/wiki/6.-Art-Bible#technical-guidelines)
 
+* [Tech Design Document](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document)
+     * [Introduction](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#introduction)
+     * [Technical goals](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#technical-goals)
+     * [Target Platform](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#target-platform)
+     * [External Tools to develop](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#external-tools-to-develop)
+     * [Branching](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#branching)
+     * [Code Style Guidelines](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#code-style-guidelines)
+          * [1. Naming Conventions](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#1-naming-conventions)
+          * [2. Variables](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#2-variables)
+          * [3. Loops](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#3-loops)
+          * [4. Conditionals](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#4-conditionals)
+          * [5. Classes and structs](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#5-classes-and-structs)
+          * [XML](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#xml)
+     * [UML](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#uml)
+     * [Target hardware](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#target-hardware)
+     * [Performance budged](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#performance-budged)
+     * [Data Layout](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#data-layout)
+     * [Version list](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#version-list)
+     * [External libraries](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#external-libraries)
+     * [Build delivery method](https://github.com/DevCrumbs/Warcraft-II/wiki/7.-Tech-Design-Document#build-delivery-method)
+
 
 
 
