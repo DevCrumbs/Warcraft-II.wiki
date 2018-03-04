@@ -63,6 +63,14 @@
           * [Buildings](https://github.com/DevCrumbs/Warcraft-II/wiki/4.-User-Interface-Document#buildings)
           * [Victory screen](https://github.com/DevCrumbs/Warcraft-II/wiki/4.-User-Interface-Document#victory-screen)
 
+* [Audio Bible](https://github.com/DevCrumbs/Warcraft-II/wiki/5.-Audio-Bible)
+     * [Description](https://github.com/DevCrumbs/Warcraft-II/wiki/5.-Audio-Bible#description)
+     * [References](https://github.com/DevCrumbs/Warcraft-II/wiki/5.-Audio-Bible#references)
+     * [Implementation](https://github.com/DevCrumbs/Warcraft-II/wiki/5.-Audio-Bible#implementation)
+     * [Samples](https://github.com/DevCrumbs/Warcraft-II/wiki/5.-Audio-Bible#samples)
+     * [Technical Guidelines](https://github.com/DevCrumbs/Warcraft-II/wiki/5.-Audio-Bible#technical-guidelines)
+
+
 
 
        
