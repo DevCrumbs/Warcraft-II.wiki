@@ -46,6 +46,7 @@
           * [Technology Tree](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#technology-tree)
           * [Units](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#units)
           * [Units' Abilities](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#units-abilities)
+          * [Unit balancing](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#unit-balancing)
      * [Map](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#map)
           * [Fog of War](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#fog-of-war)
           * [Seed System](https://github.com/DevCrumbs/Warcraft-II/wiki/3.-Game-Design-Document#seed-system)
